@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Happy Birthday, Aman!</title>
+<meta name="description" content="A little birthday surprise made with love for Aman.">
+<meta name="theme-color" content="#d7263d">
+<meta property="og:title" content="Happy Birthday, Aman!">
+<meta property="og:description" content="A secret date, a few surprises, and a lot of love.">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Kalam:wght@400;700&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fff;--ink:#1d2a55;--red:#d7263d;--blue:#1f4bb8;--line:#f2b6c0;--card:#fff;--muted:#5b6690;--shadow:rgba(215,38,61,.18);
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f1530;--ink:#eaeeff;--red:#ff5a6e;--blue:#7fa0ff;--line:#6b2e46;--card:#182046;--muted:#a9b4e6;--shadow:rgba(0,0,0,.4)}}
+:root[data-theme="dark"]{--bg:#0f1530;--ink:#eaeeff;--red:#ff5a6e;--blue:#7fa0ff;--line:#6b2e46;--card:#182046;--muted:#a9b4e6;--shadow:rgba(0,0,0,.4)}
+*{box-sizing:border-box}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+html,body{margin:0;min-height:100%}
+body{background:var(--bg);color:var(--ink);font-family:Nunito,system-ui,sans-serif;-webkit-tap-highlight-color:transparent;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.screen{display:none;min-height:100dvh;flex-direction:column;align-items:center;justify-content:center;padding:28px 18px 40px;text-align:center}
+.screen.on{display:flex}
+.card{width:100%;max-width:400px;background:var(--card);border:2px dashed var(--line);border-radius:22px;padding:22px 18px;box-shadow:0 8px 24px var(--shadow)}
+h1,h2{font-family:Bangers,Impact,sans-serif;font-weight:400;letter-spacing:.03em;margin:0}
+h1{font-size:3.4rem;color:var(--red);line-height:1}
+h2{font-size:2.2rem;color:var(--red)}
+.hand{font-family:Kalam,cursive}
+p{line-height:1.55;margin:.5em 0}
+.muted{color:var(--muted)}
+.btn{font:800 .95rem Nunito,sans-serif;border:2px solid var(--red);color:var(--red);background:var(--card);border-radius:999px;padding:12px 26px;margin:6px;cursor:pointer;min-height:44px}
+.btn.fill{background:var(--red);color:#fff}
+.btn:focus-visible,.gift:focus-visible,.bx:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.pic{background:#fff;border-radius:16px;display:block;margin:0 auto}
+.hang{position:fixed;top:env(safe-area-inset-top,0px);left:14px;width:64px;z-index:5;pointer-events:none;transform-origin:50% 0;animation:sw 4s ease-in-out infinite}
+.hang::before{content:"";display:block;width:2px;height:34px;background:var(--ink);margin:0 auto;opacity:.6}
+.hang img{width:64px;background:#fff;border-radius:50%}
+@keyframes sw{50%{transform:rotate(9deg)}0%,100%{transform:rotate(-9deg)}}
+.boxes{position:relative;display:flex;gap:10px;justify-content:center;margin:18px 0}
+.bx{width:54px;height:62px;border:2px solid var(--line);border-radius:12px;display:grid;place-items:center;font:800 1.6rem Nunito;background:var(--card);color:var(--ink)}
+.bx.cur{border-color:var(--red)}
+.boxes input{position:absolute;inset:0;opacity:0;width:100%;font-size:16px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.gift{background:var(--card);border:2px solid var(--line);border-radius:16px;padding:10px 6px;font:800 .85rem Nunito;color:var(--ink);cursor:pointer}
+.gift img{height:84px;width:auto;max-width:100%;object-fit:contain;display:block;margin:0 auto 6px;background:#fff;border-radius:10px}
+[hidden]{display:none!important}
+.nope{display:none}.nope.on{display:block}
+.shake{animation:sh .4s}
+@keyframes sh{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}
+.row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;width:100%;padding:10px 6px 18px;-webkit-overflow-scrolling:touch}
+.pol{flex:0 0 190px;scroll-snap-align:center;background:#fff;color:#1d2a55;padding:10px 10px 14px;border-radius:6px;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.pol:nth-child(odd){transform:rotate(-2deg)}.pol:nth-child(even){transform:rotate(2deg)}
+.pol img{width:100%;height:170px;object-fit:contain;background:#f6f6f6}
+.pol span{font:700 .95rem Kalam,cursive;display:block;margin-top:8px}
+.garden{position:relative;height:230px;border-radius:16px;overflow:hidden;background:linear-gradient(#fff 55%,#d9f1d0 55%);cursor:pointer;touch-action:manipulation}
+.garden img{position:absolute;left:50%;bottom:30px;height:120px;transform:translateX(-50%);pointer-events:none}
+.fl{position:absolute;font-size:2rem;transform:translate(-50%,-50%);animation:pop .4s cubic-bezier(.3,1.6,.5,1)}
+@keyframes pop{from{transform:translate(-50%,-50%) scale(0)}}
+.paper{width:100%;max-width:400px;background:var(--card);border-left:5px solid var(--red);border-radius:10px;padding:20px 18px;text-align:left;box-shadow:0 8px 24px var(--shadow);font-family:Kalam,cursive;font-size:1.12rem;line-height:1.65}
+.bar{height:6px;border-radius:6px;background:var(--line);margin:14px 0;overflow:hidden}.bar i{display:block;height:100%;width:0;background:var(--red)}
+.play{width:64px;height:64px;border-radius:50%;border:2px solid var(--red);background:var(--card);color:var(--red);font-size:1.6rem;cursor:pointer}
+.cake{font-size:2.6rem;display:flex;gap:10px;justify-content:center;margin:12px 0}
+.cd{background:none;border:0;font-size:2.4rem;cursor:pointer;min-width:48px;min-height:64px;border-radius:12px}
+.cd:focus-visible{outline:3px solid var(--blue)}
+.rs{min-height:7.5em;display:grid;place-items:center;font:700 1.25rem/1.5 Kalam,cursive;padding:6px 4px}
+.fh{position:fixed;bottom:-30px;z-index:0;pointer-events:none;opacity:.35;animation:fl linear infinite}
+@keyframes fl{to{transform:translateY(-115dvh) rotate(25deg)}}
+.screen{position:relative;z-index:1}
+.sub{font:700 1.05rem Kalam,cursive;color:var(--blue);margin:2px 0 6px}
+.foot{margin-top:18px;font:700 .95rem Kalam,cursive;color:var(--muted)}
+#cf{position:fixed;inset:0;pointer-events:none;z-index:50}
+@media (prefers-reduced-motion:reduce){.hang,.shake,.fl,.fh{animation:none}.fh{display:none}}
+</style>
+</head>
+<body>
+<canvas id="cf"></canvas>
+<div class="hang" id="hang" hidden><img src="spiderman%20%282%29.jpeg" alt=""></div>
+
+<section class="screen on" id="lock">
+  <img class="pic" src="spiderman%20%2811%29.jpeg" alt="Chibi Iron Spider" style="height:130px;width:auto">
+  <h2 style="margin-top:14px">Enter the secret date</h2>
+  <p class="muted">A date only we know: Baishakh, then the day</p>
+  <div class="boxes" id="boxes"><span class="bx"></span><span class="bx"></span><span class="bx"></span><span class="bx"></span><input id="code" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" aria-label="Secret date, four digits, month then day"></div>
+  <div class="card nope" id="nope"><img class="pic" src="spiderman%20%283%29.jpeg" alt="Spidey hanging upside down" style="height:110px;width:auto"><h2>No, try again</h2><button class="btn" id="again">Try again</button></div>
+  <p class="muted" style="font-size:.85rem">Hint: it’s your birthday, in Baishakh</p>
+</section>
+
+<section class="screen" id="hello">
+  <div class="card">
+    <img class="pic" src="spiderman%20%2816%29.jpeg" alt="Chibi Spider-Man with a birthday cake" style="height:170px;width:auto">
+    <h1 style="margin-top:10px">Hello Aman!</h1>
+    <p class="sub">Someone very special turns a year older</p>
+    <p class="muted" id="count"></p>
+    <p>Would you like to open your gift?</p>
+    <button class="btn fill" id="yes">Yes please</button>
+    <button class="btn" id="no">No thanks</button>
+    <p class="hand" id="noMsg" style="color:var(--red);min-height:1.5em"></p>
+  </div>
+</section>
+
+<section class="screen" id="gifts">
+  <div class="card">
+    <img class="pic" src="spiderman%20%289%29.jpeg" alt="Spidey sitting on a birthday cake" style="height:120px;width:auto;margin:0 auto 8px">
+    <h2>Pick a gift</h2>
+    <p class="muted">Choose one to open</p>
+    <div class="grid">
+      <button class="gift" data-go="memories"><img src="spiderman%20%287%29.jpeg" alt="">Our memories</button>
+      <button class="gift" data-go="reasons"><img src="spiderman%20%2810%29.jpeg" alt="">Why I love you</button>
+      <button class="gift" data-go="letter"><img src="spiderman%20%285%29.jpeg" alt="">Birthday letter</button>
+      <button class="gift" data-go="song"><img src="spiderman%20%281%29.jpeg" alt="">Your song</button>
+      <button class="gift" data-go="flowers"><img src="spiderman%20%2812%29.jpeg" alt="">Flowers</button>
+      <button class="gift" data-go="wish"><img src="spiderman%20%2815%29.jpeg" alt="">Make a wish</button>
+    </div>
+    <p class="foot">Made with love, only for you</p>
+  </div>
+</section>
+
+<section class="screen" id="memories">
+  <img class="pic" src="spiderman%20%284%29.jpeg" alt="Spidey holding a heart" style="height:110px;width:auto;margin-bottom:6px">
+  <h2>Our memories</h2>
+  <p class="muted">Swipe through, my love</p>
+  <div class="row">
+    <div class="pol"><img src="couple%20%281%29.jpeg" alt="Photo of us, 1" onerror="this.onerror=null;this.src=PH"><span>Us, always</span></div>
+    <div class="pol"><img src="couple%20%282%29.jpeg" alt="Photo of us, 2" onerror="this.onerror=null;this.src=PH"><span>My favorite place is next to you</span></div>
+    <div class="pol"><img src="couple%20%283%29.jpeg" alt="Photo of us, 3" onerror="this.onerror=null;this.src=PH"><span>Hold me like this forever</span></div>
+    <div class="pol"><img src="couple%20%284%29.jpeg" alt="Photo of us, 4" onerror="this.onerror=null;this.src=PH"><span>Every moment with you counts</span></div>
+  </div>
+  <button class="btn back">Return</button>
+</section>
+
+<section class="screen" id="flowers">
+  <div class="card">
+    <h2>Plant a garden</h2>
+    <p class="muted">Tap the grass to grow flowers for Aman</p>
+    <div class="garden" id="garden"><img src="spiderman%20%2812%29.jpeg" alt="Spidey with a bouquet"></div>
+    <p class="hand" id="fc">0 flowers planted</p>
+    <button class="btn back">Return</button>
+  </div>
+</section>
+
+<section class="screen" id="song">
+  <div class="card">
+    <p class="muted">A tune for your day</p>
+    <img class="pic" src="spiderman%20%281%29.jpeg" alt="Spidey with headphones and a teddy bear" style="width:200px">
+    <div style="margin-top:14px"><button class="play" id="play" aria-label="Play birthday tune">▶</button></div>
+    <div class="bar"><i id="prog"></i></div>
+    <button class="btn back">Return</button>
+  </div>
+</section>
+
+<section class="screen" id="letter">
+  <img class="pic" src="spiderman%20%2814%29.jpeg" alt="" style="height:90px;width:auto;background:none">
+  <div class="paper">
+    <!-- Edit this message to make it yours -->
+    My dearest Aman,<br><br>
+    Happy Birthday to the most precious person in my life. You are my calm, my laughter, and my favorite part of every single day.<br><br>
+    Thank you for being you: for your patience, your warm heart, and the way you make me feel safe just by being near. You deserve every good thing this world has, and I’ll always cheer for you.<br><br>
+    May this year bring you happiness, success, and all the dreams you’ve been quietly carrying. And wherever life takes us, I hope I’m right beside you.<br><br>
+    With great power comes great love, and mine is all yours.
+    <div style="text-align:right;margin-top:12px;font-weight:700;color:var(--red)">Yours, always ❤</div>
+  </div>
+  <img class="pic" src="spiderman%20%286%29.jpeg" alt="Spidey says I love you" style="height:130px;width:auto;margin-top:14px">
+  <button class="btn back" style="margin-top:14px">Return</button>
+</section>
+
+<section class="screen" id="reasons">
+  <div class="card">
+    <h2>Why I love you</h2>
+    <img class="pic" src="spiderman%20%2810%29.jpeg" alt="" style="height:110px;width:auto;margin-top:8px">
+    <div class="rs" id="rs" aria-live="polite"></div>
+    <p class="muted" id="rn"></p>
+    <button class="btn fill" id="nx">Next reason</button>
+    <button class="btn back">Return</button>
+  </div>
+</section>
+
+<section class="screen" id="wish">
+  <div class="card">
+    <h2>Make a wish</h2>
+    <img class="pic" src="spiderman%20%2813%29.jpeg" alt="Spidey holding a birthday cake" style="height:170px;width:auto">
+    <p class="muted">Tap each candle to blow it out</p>
+    <div class="cake" id="cakes"></div>
+    <img id="party" class="pic" src="spiderman%20%2815%29.jpeg" alt="Spidey with a happy birthday sign" hidden style="height:120px;width:auto;margin:8px auto">
+    <p class="hand" id="wm" style="min-height:3.2em;color:var(--red);font-size:1.15rem"></p>
+    <button class="btn back">Return</button>
+  </div>
+</section>
+
+<script>
+const PH="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 340'%3E%3Crect width='300' height='340' fill='%23fde4e8'/%3E%3Ctext x='150' y='190' font-size='80' text-anchor='middle'%3E%E2%9D%A4%3C/text%3E%3C/svg%3E";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const SECRET='0117'; // Baishakh 17
+function show(id){$$('.screen').forEach(s=>s.classList.toggle('on',s.id===id));$('#hang').hidden=!(id==='hello'||id==='gifts');window.scrollTo(0,0);if(id!=='song')stopSong()}
+// lock
+const code=$('#code'),bx=$$('.bx');
+function draw(){bx.forEach((b,i)=>{b.textContent=code.value[i]||'';b.classList.toggle('cur',i===code.value.length)})}
+code.addEventListener('input',()=>{code.value=code.value.replace(/\D/g,'').slice(0,4);draw();
+ if(code.value.length===4){if(code.value===SECRET){confetti();code.blur();setTimeout(()=>{show('hello');countdown()},500)}else{$('#nope').classList.add('on','shake');setTimeout(()=>$('#nope').classList.remove('shake'),450);code.blur()}}});
+$('#again').onclick=()=>{code.value='';draw();$('#nope').classList.remove('on');code.focus()};
+$('#boxes').addEventListener('click',()=>code.focus());draw();
+// hello
+function countdown(){const n=new Date(),T=new Date(2027,3,30),td=new Date(n.getFullYear(),n.getMonth(),n.getDate());
+ const lbl='Baishakh 17 · Friday, April 30, 2027';
+ if(td.getTime()===T.getTime()){$('#count').textContent='It’s your birthday today!';confetti();return}
+ if(td>T){$('#count').textContent='Baishakh 17 is your day, always';return}
+ $('#count').textContent=lbl}
+$('#yes').onclick=()=>{confetti();show('gifts')};
+const msgs=['Spidey says nope!','Nice try, web-head','The gift is waiting!'];let mi=0;
+$('#no').onclick=()=>{$('#noMsg').textContent=msgs[mi++%msgs.length];$('#no').style.transform='translate('+(Math.random()*60-30)+'px,'+(Math.random()*20-10)+'px)'};
+$$('.gift').forEach(g=>g.onclick=()=>show(g.dataset.go));
+$$('.back').forEach(b=>b.onclick=()=>show('gifts'));
+$$('.gift').forEach(g=>{if(g.dataset.go==='wish')g.addEventListener('click',cakes)});
+// flowers
+let fc=0;const EM=['🌸','🌷','🌼','🌹','🌻','💐'];
+$('#garden').addEventListener('click',e=>{const r=e.currentTarget.getBoundingClientRect(),f=document.createElement('span');f.className='fl';
+ f.textContent=EM[Math.floor(Math.random()*EM.length)];f.style.left=(e.clientX-r.left)+'px';f.style.top=(e.clientY-r.top)+'px';e.currentTarget.appendChild(f);
+ $('#fc').textContent=(++fc)+' flower'+(fc===1?'':'s')+' planted'});
+// reasons
+const RS=['You make ordinary days feel like my favorite ones.','Your smile fixes everything, even my worst mood.','You’re my safe place, my home, my calm.','You care so much, even when you pretend you don’t.','With you, silence is peaceful and laughter never ends.','You deserve the whole world, and I’ll keep giving you every piece I can.','You’re the first person I want to tell everything to.','Your hugs are my favorite place on earth.','You make me want to be better, every single day.','Even Spider-Man couldn’t save me from falling for you.','Every love song suddenly makes sense because of you.','Thank you for choosing me, again and again.','You are my favorite notification.','Whatever happens, I’m on your side. Always.'];
+let ri=0;function showR(){$('#rs').textContent=RS[ri];$('#rn').textContent=(ri+1)+' of '+RS.length}
+$('#nx').onclick=()=>{ri=(ri+1)%RS.length;showR();if(ri===0)confetti()};showR();
+// wish
+const WM=['Close your eyes and wish for something beautiful.','Wish granted. Whatever you asked for, I’ll help you chase it.'];
+function cakes(){const c=$('#cakes');c.innerHTML='';$('#party').hidden=true;$('#wm').textContent=WM[0];
+ for(let i=0;i<5;i++){const b=document.createElement('button');b.className='cd';b.textContent='🕯️';b.setAttribute('aria-label','Candle '+(i+1));
+  b.onclick=()=>{b.textContent='💨';b.disabled=true;if($$('.cd:disabled').length===5){$('#wm').textContent=WM[1];$('#party').hidden=false;confetti()}};c.appendChild(b)}}
+cakes();
+// floating hearts
+if(!matchMedia('(prefers-reduced-motion:reduce)').matches)for(let i=0;i<9;i++){const s=document.createElement('span');s.className='fh';s.textContent=['❤','💕','🕷️'][i%3];
+ s.style.cssText='left:'+(5+i*11)+'%;font-size:'+(16+i%4*6)+'px;animation-duration:'+(11+i*1.7)+'s;animation-delay:-'+(i*2.3)+'s';document.body.appendChild(s)}
+// song: Happy Birthday via WebAudio
+let ac,timer,playing=false,t0=0;
+const SEQ=[[0,.75],[0,.25],[2,1],[0,1],[5,1],[4,2],[0,.75],[0,.25],[2,1],[0,1],[7,1],[5,2],[0,.75],[0,.25],[12,1],[9,1],[5,1],[4,1],[2,2],[10,.75],[10,.25],[9,1],[5,1],[7,1],[5,2]];
+const BEAT=.45,TOTAL=SEQ.reduce((a,n)=>a+n[1],0)*BEAT;
+function startSong(){ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();let t=ac.currentTime+.05;t0=t;
+ SEQ.forEach(([s,d])=>{const o=ac.createOscillator(),g=ac.createGain();o.type='triangle';o.frequency.value=261.63*Math.pow(2,s/12);
+  g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.25,t+.03);g.gain.exponentialRampToValueAtTime(.001,t+d*BEAT);
+  o.connect(g).connect(ac.destination);o.start(t);o.stop(t+d*BEAT+.05);t+=d*BEAT});
+ playing=true;$('#play').textContent='❚❚';
+ timer=setInterval(()=>{const p=(ac.currentTime-t0)/TOTAL;$('#prog').style.width=Math.min(100,p*100)+'%';if(p>=1)stopSong()},100)}
+function stopSong(){clearInterval(timer);if(ac&&playing){ac.close();ac=null}playing=false;$('#play').textContent='▶';$('#prog').style.width='0'}
+$('#play').onclick=()=>playing?stopSong():startSong();
+// confetti
+const cv=$('#cf'),cx=cv.getContext('2d');let ps=[];
+function rsz(){cv.width=innerWidth;cv.height=innerHeight}rsz();addEventListener('resize',rsz);
+function confetti(){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const C=['#d7263d','#1f4bb8','#fff','#ffd23f'];
+ for(let i=0;i<110;i++)ps.push({x:innerWidth/2,y:innerHeight/3,vx:(Math.random()-.5)*12,vy:Math.random()*-12-3,c:C[i%4],s:5+Math.random()*5,r:Math.random()*6});
+ if(ps.length===110)tick()}
+function tick(){cx.clearRect(0,0,cv.width,cv.height);ps.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.35;p.r+=.2;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/2,p.s,p.s*.6);cx.restore()});
+ ps=ps.filter(p=>p.y<innerHeight+20);if(ps.length)requestAnimationFrame(tick)}
+</script>
+</body>
+</html>
